@@ -1,6 +1,11 @@
 {
   "success": true,
   "enabled": true,
-  "updatedAt": "2026-12-20T15:47:31.381Z",
-  "players": []
+  "updatedAt": "2026-12-21T02:08:57.930Z",
+  "players": [
+    {
+      "name": "michilloron",
+      "discordId": "760591348415463475"
+    }
+  ]
 }
